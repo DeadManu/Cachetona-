@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis recuerdos más bonitos</title>
+  <meta name="description" content="Galería vertical con recuerdos especiales bajo un cielo estrellado." />
+  <!-- Enlazamos la hoja de estilos -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Contenedor para el fondo de estrellas -->
+  <div id="star-container" aria-hidden="true"></div>
+
+  <!-- Texto emocional sobre la galería -->
+  <div id="overlay-text">Por más momentos bonitos</div>
+
+  <!-- Controles de música: botón y elemento de audio -->
+  <button id="musicToggle" class="music-toggle">♪ Escuchar audio</button>
+  <audio id="bgMusic" src="assets/music.mp3" preload="auto" loop></audio>
+
+  <!-- Contenedor de las diapositivas (secciones) -->
+  <div id="slides"></div>
+
+  <!-- Script principal para generar estrellas y cargar fotos -->
+  <script src="js/script.js"></script>
+</body>
+</html>
